@@ -2,11 +2,11 @@
 title: "Incidence of influenza-like illness in France"
 author: "Konrad Hinsen"
 output:
-  pdf_document:
-    toc: true
   html_document:
     toc: true
     theme: journal
+  pdf_document:
+    toc: true
 documentclass: article
 classoption: a4paper
 header-includes:
@@ -26,6 +26,7 @@ The data on the incidence of influenza-like illness are available from the Web s
 data_url = "inc-25-PAY-ds2.csv"
 ```
 I could have used the df command to pass the csv to it. However we use `data_url` variable in another function. I thought that instead of changing the variable in the computational document I will just give it the path locally and then I don't have to change anything else. 
+I also added the old link here in case it presents a point of interest: "http://www.sentiweb.fr/datasets/incidence-PAY-3.csv"
 
 This is the documentation of the data from [the download site](https://ns.sentiweb.fr/incidence/csv-schema-v1.json):
 
